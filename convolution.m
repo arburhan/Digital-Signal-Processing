@@ -1,0 +1,12 @@
+x=input('enter the 1st sequence');
+h=input('enter the 2nd sequence');
+y=conv(x,h); subplot(3,1,1);
+stem(x); xlabel('(x) n');
+ylabel('amplitude');
+subplot(3,1,2); stem(h);
+xlabel('(y) n');
+ylabel('amplitude');
+subplot(3,1,3); stem(y);
+xlabel('(h) n');
+ylabel('amplitude');
+title('the resultant signal is ');
